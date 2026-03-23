@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportShield AI</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    🏆 SportShield <span>AI</span>
+</header>
+
+<div class="container">
+
+    <!-- Input Card -->
+    <div class="card">
+        <h2>Athlete Data Input</h2>
+
+        <input type="number" id="age" placeholder="Age">
+        <input type="number" id="hours" placeholder="Training Hours / Week">
+        <input type="number" id="fatigue" placeholder="Fatigue Level (1-10)">
+        <input type="number" id="injury" placeholder="Past Injuries (Count)">
+
+        <button onclick="predict()">Analyze Risk</button>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <!-- Info Card -->
+    <div class="card">
+        <h2>About SportShield AI</h2>
+        <p>
+            SportShield AI helps athletes predict injury risks using smart data analysis.
+            Stay safe and perform better with AI-powered insights.
+        </p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 SportShield AI | Play Smart. Stay Safe.
+</footer>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
